@@ -1,6 +1,6 @@
 # Razan — portfolio
 
-Hi, I'm Razan, a software engineer with a degree in biotechnology. I've been
+Hi, I'm Razan, a software developer with a degree in biotechnology. I've been
 building games with Unity and C# since 2023, and I also build tools people can
 use — including a DNA analysis toolkit in Python that puts the degree to work. This repo is my
 portfolio site: one self-contained `index.html`, no build step, no dependencies.
