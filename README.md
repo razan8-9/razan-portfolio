@@ -1,26 +1,30 @@
 # Razan — portfolio
 
-Hi, I'm Razan, a software engineer. I've been building games with Unity and C#
-since 2023, and I also build tools and interactive software. This repo is my
+Hi, I'm Razan, a software engineer with a degree in biotechnology. I've been
+building games with Unity and C# since 2023, and I also build tools people can
+use — including a DNA analysis toolkit in Python that puts the degree to work. This repo is my
 portfolio site: one self-contained `index.html`, no build step, no dependencies.
 Project preview images load from each project's own repo.
 
-I'm looking for my next role — games, developer tools, interactive products, or
-systems-heavy software — in Haifa, Tel Aviv, or remote.
+I'm looking for my next role — games, developer tools, health and education
+software, or systems-heavy work — in Haifa, Tel Aviv, or remote.
 
 - GitHub: https://github.com/razan8-9
 
 ## What's on the site
 
-Four featured projects written up as short case studies (the problem, the
+Eleven projects: five featured as short case studies (the problem, the
 decision I made, how I checked it worked), then the rest in a compact grid:
 
 | Project | What it is | Repo |
 | --- | --- | --- |
+| GeneLens | DNA sequence analysis in Python — FASTA, ORFs, restriction sites, primer checks, mutation comparison | https://github.com/razan8-9/GeneLens |
 | CollabCanvas | Realtime collaborative whiteboard — Node, WebSockets, rooms, presence, undo | https://github.com/razan8-9/CollabCanvas |
 | CodeAtlas | Codebase visualizer — dependency graph, complexity hotspots, cycle detection | https://github.com/razan8-9/CodeAtlas |
 | DataLens | CSV explorer — statistics, charts, anomaly detection, forecast | https://github.com/razan8-9/DataLens |
 | Dungeon Delver | Procedural roguelike — seeded generation, BFS enemy AI | https://github.com/razan8-9/Dungeon-Delver |
+| FocusFlow | ADHD-friendly planner — brain dump, tiny-step splitter, energy check-in, gentle timer | https://github.com/razan8-9/FocusFlow |
+| RoutineBoard | Visual routines and social stories for autistic kids, families, teachers | https://github.com/razan8-9/RoutineBoard |
 | Questbound RPG System | Quests, inventory, dialogue, save/load | https://github.com/razan8-9/Questbound-RPG-System |
 | Neon Rush 3D | 3D endless runner — object pooling, mobile input | https://github.com/razan8-9/Neon-Rush-3D |
 | Starfall Defender | Tower defense (Final-Project) | https://github.com/razan8-9/Final-Project |

@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Razan — Software Engineer (Unity, C#, JavaScript)</title>
-<meta name="description" content="I'm Razan, a software engineer. I've built games with Unity and C# since 2023, and I also build tools and interactive software. Looking for my next role in Haifa, Tel Aviv, or remote.">
+<title>Razan — Software Engineer (Unity, C#, Python, JavaScript)</title>
+<meta name="description" content="I'm Razan, a software engineer with a degree in biotechnology. I've built games with Unity and C# since 2023, and I also build tools people can use — a DNA analysis toolkit in Python, an ADHD-friendly planner, visual routines for autistic kids. Looking for my next role in Haifa, Tel Aviv, or remote.">
 <meta property="og:title" content="Razan — Software Engineer">
-<meta property="og:description" content="Unity &amp; C# since 2023. Games, developer tools, realtime and data software. Haifa / Tel Aviv / remote.">
+<meta property="og:description" content="Software engineer, biotechnology degree. Unity &amp; C# since 2023, Python and JavaScript too. Games, tools, and useful software. Haifa / Tel Aviv / remote.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f1a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23e8c07a' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 <style>
@@ -186,14 +186,15 @@
   <div class="wrap hero">
     <span class="status"><span class="dot" aria-hidden="true"></span>Looking for my next role — Haifa, Tel Aviv, or remote</span>
     <h1>Hi, I'm <span class="accent">Razan</span>.</h1>
-    <p class="role">Software engineer — Unity &amp; C# since 2023, plus JavaScript and Node.</p>
+    <p class="role">Software engineer with a biotechnology degree — Unity &amp; C# since 2023, plus Python and JavaScript.</p>
     <p class="lede">
-      I started in game development, and games are still where a lot of my work lives.
-      But the problems I like — state that has to stay consistent, systems that have to
-      stay fast, tools people actually understand — show up everywhere. So alongside five
-      Unity games, I've built a <strong>realtime whiteboard</strong>, a
-      <strong>codebase visualizer</strong>, and a <strong>CSV explorer</strong>.
-      Everything below is on GitHub, with the code and the tests.
+      I came to software from two directions: a degree in biotechnology, and game
+      development, which I've been doing since 2023. Both taught me to think in systems —
+      how state changes, what breaks at the edges, whether the thing still works when it's
+      running fast or the input is messy. So alongside five Unity games, I've built a
+      <strong>DNA analysis toolkit in Python</strong>, an <strong>ADHD-friendly planner</strong>,
+      <strong>visual routines for autistic kids</strong>, a realtime whiteboard, a codebase
+      visualizer, and a CSV explorer. Eleven projects, all on GitHub with the code and the tests.
     </p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#work">See the work</a>
@@ -201,7 +202,7 @@
     </div>
     <div class="hero-meta">
       <span>📍 Haifa · Tel Aviv · Remote</span>
-      <span>Open to games, tools, interactive products, and systems-heavy software</span>
+      <span>Open to games, tools, health and education software, and systems-heavy work</span>
     </div>
   </div>
 
@@ -210,9 +211,28 @@
     <div class="wrap">
       <div class="section-head reveal">
         <p class="kicker">Featured work</p>
-        <h2>Four projects, and the decisions behind them</h2>
+        <h2>Five projects, and the decisions behind them</h2>
         <p>Short version of each: what I was trying to solve, the call I made, and how I checked it worked. The READMEs go deeper.</p>
       </div>
+
+
+      <article class="case reveal">
+        <div class="thumb">
+          <img src="https://raw.githubusercontent.com/razan8-9/GeneLens/main/preview/app-preview.svg" alt="GeneLens preview: DNA sequence analysis results" loading="lazy">
+          <span class="badge">Software · Python</span>
+        </div>
+        <div class="case-body">
+          <h3>GeneLens</h3>
+          <p class="sub">DNA sequence analysis toolkit · Python, CLI + web demo</p>
+          <p><strong>The problem.</strong> My degree is in biotechnology, and a lot of everyday sequence work — GC content, open reading frames, where an enzyme cuts, whether a primer is any good — means bouncing between heavyweight tools and websites that want your sequence uploaded. I wanted one small toolkit that does the common jobs locally and explains its answers.</p>
+          <p><strong>The call I made.</strong> Pure standard-library Python, no dependencies, with a CLI for real work and a static web demo that mirrors the same rules. Where the science has judgement calls, the tool says so instead of hiding them: primer melting temperature is shown with the method named, the hairpin check is labelled a rough smell test, and mutation comparison uses end-to-end alignment with its limits written down. It's an educational tool, not a clinical one, and it says that too.</p>
+          <p><strong>Where it stands.</strong> FASTA parsing, transcription and translation, six-frame ORF finding, restriction sites for ten enzymes, primer checks, and mutation comparison with identity percentage. The standard genetic code only, for now.</p>
+          <ul class="proof"><li>50 unit tests</li><li>Zero dependencies</li><li>Runs locally — sequences stay on your machine</li></ul>
+          <div class="case-links">
+            <a class="card-link" href="https://github.com/razan8-9/GeneLens" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
 
       <article class="case reveal">
         <div class="thumb">
@@ -294,9 +314,38 @@
       <div class="section-head reveal">
         <p class="kicker">More projects</p>
         <h2>The rest of the shelf</h2>
-        <p>Four more Unity projects, each built around one system I wanted to get right.</p>
+        <p>Two tools built for real daily life, and four Unity projects each built around one system I wanted to get right.</p>
       </div>
       <div class="cards">
+
+
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://raw.githubusercontent.com/razan8-9/FocusFlow/main/preview/app-preview.svg" alt="FocusFlow preview: a calm Now, Next, Later planner board" loading="lazy">
+            <span class="badge">Software</span>
+          </div>
+          <div class="card-body">
+            <h3>FocusFlow</h3>
+            <p class="sub">ADHD-friendly daily planner</p>
+            <p>Built around how an ADHD day actually goes: brain-dump everything first, sort it into Now / Next / Later, and let the app split big tasks into tiny steps where the first step is always a small physical action. An energy check-in suggests what size of task fits right now, the focus timer never alarms, and finishing early still counts. No streaks, no shaming.</p>
+            <ul class="tags"><li>JavaScript</li><li>Accessibility</li><li>localStorage</li><li>36 tests</li></ul>
+            <a class="card-link" href="https://github.com/razan8-9/FocusFlow" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://raw.githubusercontent.com/razan8-9/RoutineBoard/main/preview/app-preview.svg" alt="RoutineBoard preview: a visual morning routine with pictogram cards" loading="lazy">
+            <span class="badge">Software</span>
+          </div>
+          <div class="card-body">
+            <h3>RoutineBoard</h3>
+            <p class="sub">Visual routines &amp; social stories</p>
+            <p>For autistic kids, families, and teachers: build a step-by-step visual schedule from pictogram cards, run it in check-off mode with a visual timer, or use a First–Then board. Social-story templates for the dentist, the bus, a new classroom — editable, printable, with calm and high-contrast themes. The pictograms are my own drawings, not a licensed symbol set, and the README is honest about that.</p>
+            <ul class="tags"><li>JavaScript</li><li>Print stylesheet</li><li>Accessibility</li><li>29 tests</li></ul>
+            <a class="card-link" href="https://github.com/razan8-9/RoutineBoard" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
 
         <article class="card reveal">
           <div class="thumb">
@@ -372,9 +421,10 @@
           <h3>Languages &amp; tools</h3>
           <ul>
             <li>C# and Unity (since 2023)</li>
+            <li>Python — CLI tools, parsing, alignment</li>
             <li>JavaScript, Node.js, HTML/CSS</li>
             <li>Git and GitHub</li>
-            <li>Unit testing — NUnit EditMode, node:test</li>
+            <li>Unit testing — NUnit EditMode, unittest, node:test</li>
           </ul>
         </div>
         <div class="skill-card reveal">
@@ -394,6 +444,8 @@
             <li>Data work — parsing, statistics, anomaly detection</li>
             <li>Graph algorithms and canvas visualization</li>
             <li>Input validation at trust boundaries</li>
+            <li>Bioinformatics basics — sequences, ORFs, primers</li>
+            <li>Accessible design — calm UI, print, keyboard</li>
           </ul>
         </div>
       </div>
@@ -409,15 +461,17 @@
       </div>
       <div class="about-grid">
         <div class="panel reveal">
-          <p>I started learning game development in <strong>2023</strong> and have been building with Unity and C# since. Games taught me to think in systems: how state changes, what breaks at the edges, and whether the thing still feels good when it's running fast.</p>
-          <p>That way of thinking turned out to travel. The whiteboard's stroke log, the dungeon's seeded generation, the CSV parser's state machine — different domains, same habits: keep the core logic separate from the presentation, make it testable, and write down the tradeoffs instead of hiding them.</p>
-          <p>I'm a <strong>quick learner</strong> and I'm not limiting myself to one corner of the industry. Games, developer tools, interactive products, systems-heavy software — if the problems are interesting, I want to hear about them.</p>
+          <p>My degree is in <strong>biotechnology</strong>. I started learning game development in <strong>2023</strong> and have been building with Unity and C# since. The lab and the game engine taught me the same habit from opposite ends: think in systems, respect the edge cases, and check your work instead of trusting it.</p>
+          <p>That way of thinking turned out to travel. GeneLens is where the two halves of my background meet — sequence analysis written the way I'd write a game system, core logic separate from presentation, tested, tradeoffs written down. FocusFlow and RoutineBoard came from a simpler question: what software would actually help someone through their day?</p>
+          <p>I'm a <strong>quick learner</strong> and I'm not limiting myself to one corner of the industry. Games, developer tools, health and education software, systems-heavy work — if the problems are interesting, I want to hear about them.</p>
         </div>
         <div class="panel reveal">
           <ul class="facts">
             <li><span class="k">Looking for</span><span class="v">Software engineering role</span></li>
-            <li><span class="k">Areas</span><span class="v">Games · tools · interactive · systems</span></li>
-            <li><span class="k">Core stack</span><span class="v">Unity · C# · JavaScript · Node</span></li>
+            <li><span class="k">Areas</span><span class="v">Games · tools · health &amp; education · systems</span></li>
+            <li><span class="k">Core stack</span><span class="v">Unity · C# · Python · JavaScript</span></li>
+            <li><span class="k">Degree</span><span class="v">Biotechnology</span></li>
+            <li><span class="k">Projects</span><span class="v">11 public on GitHub</span></li>
             <li><span class="k">Building since</span><span class="v">2023</span></li>
             <li><span class="k">Location</span><span class="v">Haifa / Tel Aviv / Remote</span></li>
             <li><span class="k">GitHub</span><span class="v"><a href="https://github.com/razan8-9" target="_blank" rel="noopener">github.com/razan8-9 ↗</a></span></li>
