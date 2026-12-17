@@ -110,6 +110,7 @@
   .card-body .sub{color:var(--gold);font-size:13.5px;font-weight:600;margin-bottom:10px}
   .card-body p{color:var(--muted);font-size:15px;margin-bottom:16px}
   .card-body .tags{margin-bottom:18px}
+  .card-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:auto}
   .card-body .card-link{margin-top:auto}
   .preview-note{color:var(--faint);font-size:14px;margin-top:24px}
 
@@ -230,6 +231,7 @@
           <p><strong>Where it stands.</strong> FASTA parsing, transcription and translation, six-frame ORF finding, restriction sites for ten enzymes, primer checks, and mutation comparison with identity percentage. The standard genetic code only, for now.</p>
           <ul class="proof"><li>50 unit tests</li><li>Zero dependencies</li><li>Runs locally — sequences stay on your machine</li></ul>
           <div class="case-links">
+            <a class="card-link" href="https://razan8-9.github.io/GeneLens/web/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
             <a class="card-link" href="https://github.com/razan8-9/GeneLens" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -248,6 +250,7 @@
           <p><strong>Where it stands.</strong> Rooms by link, live presence, reconnect with snapshot resync. Rooms live in memory for now — a restart clears boards, and the README explains how the log would map onto a database table.</p>
           <ul class="proof"><li>15 unit tests</li><li>Live two-client WebSocket checks</li><li>No build step</li></ul>
           <div class="case-links">
+            <a class="card-link" href="https://razan8-9.github.io/CollabCanvas/public/" target="_blank" rel="noopener">Try it live (demo mode) <span class="arrow" aria-hidden="true">→</span></a>
             <a class="card-link" href="https://github.com/razan8-9/CollabCanvas" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -266,6 +269,7 @@
           <p><strong>Where it stands.</strong> Ships with a 12-file sample codebase (with a deliberate cycle in it) so it demos on first load. The layout is O(n²), which is fine for reading-sized graphs and wrong for a monorepo — noted in the README too.</p>
           <ul class="proof"><li>14 unit tests</li><li>Zero dependencies</li><li>Runs fully in the browser</li></ul>
           <div class="case-links">
+            <a class="card-link" href="https://razan8-9.github.io/CodeAtlas/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
             <a class="card-link" href="https://github.com/razan8-9/CodeAtlas" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -284,6 +288,7 @@
           <p><strong>Where it stands.</strong> Drag in a CSV or use the built-in 216-row sample. Exports a cleaned CSV and a Markdown report. The forecast is a straight line — no seasonality yet.</p>
           <ul class="proof"><li>35 unit tests, known-value assertions</li><li>Zero dependencies</li><li>Data never leaves the page</li></ul>
           <div class="case-links">
+            <a class="card-link" href="https://razan8-9.github.io/DataLens/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
             <a class="card-link" href="https://github.com/razan8-9/DataLens" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -302,6 +307,7 @@
           <p><strong>How it's built.</strong> All the rules live in a pure C# core with no Unity references, so generation and AI are unit-testable without the engine — and the same core is ported to the playable web demo, seed for seed. Same seed, same dungeon, both platforms.</p>
           <ul class="proof"><li>EditMode tests across hundreds of seeds</li><li>Seeded, fully reproducible runs</li><li>Playable web demo in the repo</li></ul>
           <div class="case-links">
+            <a class="card-link" href="https://razan8-9.github.io/Dungeon-Delver/web/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
             <a class="card-link" href="https://github.com/razan8-9/Dungeon-Delver" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -330,7 +336,10 @@
             <p class="sub">ADHD-friendly daily planner</p>
             <p>Built around how an ADHD day actually goes: brain-dump everything first, sort it into Now / Next / Later, and let the app split big tasks into tiny steps where the first step is always a small physical action. An energy check-in suggests what size of task fits right now, the focus timer never alarms, and finishing early still counts. No streaks, no shaming.</p>
             <ul class="tags"><li>JavaScript</li><li>Accessibility</li><li>localStorage</li><li>36 tests</li></ul>
-            <a class="card-link" href="https://github.com/razan8-9/FocusFlow" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            <div class="card-links">
+              <a class="card-link" href="https://razan8-9.github.io/FocusFlow/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="card-link" href="https://github.com/razan8-9/FocusFlow" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
           </div>
         </article>
 
@@ -344,7 +353,10 @@
             <p class="sub">Visual routines &amp; social stories</p>
             <p>For autistic kids, families, and teachers: build a step-by-step visual schedule from pictogram cards, run it in check-off mode with a visual timer, or use a First–Then board. Social-story templates for the dentist, the bus, a new classroom — editable, printable, with calm and high-contrast themes. The pictograms are my own drawings, not a licensed symbol set, and the README is honest about that.</p>
             <ul class="tags"><li>JavaScript</li><li>Print stylesheet</li><li>Accessibility</li><li>29 tests</li></ul>
-            <a class="card-link" href="https://github.com/razan8-9/RoutineBoard" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            <div class="card-links">
+              <a class="card-link" href="https://razan8-9.github.io/RoutineBoard/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="card-link" href="https://github.com/razan8-9/RoutineBoard" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
           </div>
         </article>
 
@@ -358,7 +370,10 @@
             <p class="sub">Accessible, sensory-friendly trip planner</p>
             <p>Most trip planners optimize for speed. For a lot of people the better route is the quieter one — fewer transfers, step-free, less crowded. CalmCommute runs Dijkstra over a transit graph with routing profiles (fastest, fewest transfers, step-free only, quieter), then explains the trip in plain language with landmarks and a “what to expect” note for each leg. The network is a clearly labelled sample city, not live transit data, and the README says what a real version would need.</p>
             <ul class="tags"><li>Python</li><li>Dijkstra</li><li>Accessibility</li><li>29 tests</li></ul>
-            <a class="card-link" href="https://github.com/razan8-9/CalmCommute" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            <div class="card-links">
+              <a class="card-link" href="https://razan8-9.github.io/CalmCommute/web/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="card-link" href="https://github.com/razan8-9/CalmCommute" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
           </div>
         </article>
 
@@ -372,7 +387,10 @@
             <p class="sub">Quests, inventory, dialogue, save/load</p>
             <p>The architecture under an RPG, built as data-driven systems: adding a quest means adding data rows, not code paths. Turn-ins are transactional — if the reward doesn't fit in your bag, the quest stays ready instead of eating it. Save/load round-trips byte-for-byte, which makes it testable.</p>
             <ul class="tags"><li>C#</li><li>State machines</li><li>JSON persistence</li><li>EditMode tests</li></ul>
-            <a class="card-link" href="https://github.com/razan8-9/Questbound-RPG-System" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            <div class="card-links">
+              <a class="card-link" href="https://razan8-9.github.io/Questbound-RPG-System/web/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="card-link" href="https://github.com/razan8-9/Questbound-RPG-System" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
           </div>
         </article>
 
@@ -386,7 +404,10 @@
             <p class="sub">3D endless runner, built for performance</p>
             <p>Obstacles and coins come from a capped, prewarmed object pool, so a long run doesn't keep allocating. The spawn planner is seeded and guarantees at least one free lane in every row — the game can get fast, but it can't get unfair. Keyboard, mouse, and swipe input.</p>
             <ul class="tags"><li>C#</li><li>Object pooling</li><li>Mobile input</li><li>EditMode tests</li></ul>
-            <a class="card-link" href="https://github.com/razan8-9/Neon-Rush-3D" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            <div class="card-links">
+              <a class="card-link" href="https://razan8-9.github.io/Neon-Rush-3D/web/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="card-link" href="https://github.com/razan8-9/Neon-Rush-3D" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
           </div>
         </article>
 
@@ -400,7 +421,10 @@
             <p class="sub">Tower defense</p>
             <p>Three tower types, grid placement with range preview, upgrades and selling, an economy, and 10 deterministic waves. I tuned it by simulation: a reasonable build wins all 10 waves, building nothing loses by wave 3. That gap is the game.</p>
             <ul class="tags"><li>C#</li><li>Game systems</li><li>Balance by simulation</li><li>EditMode tests</li></ul>
-            <a class="card-link" href="https://github.com/razan8-9/Final-Project" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            <div class="card-links">
+              <a class="card-link" href="https://razan8-9.github.io/Final-Project/web/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="card-link" href="https://github.com/razan8-9/Final-Project" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
           </div>
         </article>
 
@@ -414,7 +438,10 @@
             <p class="sub">Seeded procedural mazes</p>
             <p>Every maze is generated from a seed, the exit sits at the BFS-farthest point from the start, and the stars hide in dead ends — so exploring is rewarded and the shortest path is never the whole story. Three difficulties, timer, best times, keyboard and touch.</p>
             <ul class="tags"><li>C#</li><li>Procedural generation</li><li>BFS</li><li>EditMode tests</li></ul>
-            <a class="card-link" href="https://github.com/razan8-9/Maze-Game" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            <div class="card-links">
+              <a class="card-link" href="https://razan8-9.github.io/Maze-Game/web/" target="_blank" rel="noopener">Try it live <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="card-link" href="https://github.com/razan8-9/Maze-Game" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
           </div>
         </article>
 
