@@ -15,7 +15,7 @@ software, or systems-heavy work — in Haifa, Tel Aviv, or remote.
 
 ## What's on the site
 
-Eleven projects: five featured as short case studies (the problem, the
+Twelve projects: five featured as short case studies (the problem, the
 decision I made, how I checked it worked), then the rest in a compact grid:
 
 | Project | What it is | Repo |
@@ -27,6 +27,7 @@ decision I made, how I checked it worked), then the rest in a compact grid:
 | Dungeon Delver | Procedural roguelike — seeded generation, BFS enemy AI | https://github.com/razan8-9/Dungeon-Delver |
 | FocusFlow | ADHD-friendly planner — brain dump, tiny-step splitter, energy check-in, gentle timer | https://github.com/razan8-9/FocusFlow |
 | RoutineBoard | Visual routines and social stories for autistic kids, families, teachers | https://github.com/razan8-9/RoutineBoard |
+| CalmCommute | Accessible, sensory-friendly trip planner in Python — Dijkstra routing profiles, plain-language directions, sample network | https://github.com/razan8-9/CalmCommute |
 | Questbound RPG System | Quests, inventory, dialogue, save/load | https://github.com/razan8-9/Questbound-RPG-System |
 | Neon Rush 3D | 3D endless runner — object pooling, mobile input | https://github.com/razan8-9/Neon-Rush-3D |
 | Starfall Defender | Tower defense (Final-Project) | https://github.com/razan8-9/Final-Project |
