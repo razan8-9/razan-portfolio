@@ -3,199 +3,163 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Razan — Software Engineer</title>
-<meta name="description" content="Razan is a software engineer building games, tools, and interactive products with Unity and C#. Based in Israel — open to roles in Haifa, Tel Aviv, or remote.">
+<title>Razan — Software Engineer (Unity, C#, JavaScript)</title>
+<meta name="description" content="I'm Razan, a software engineer. I've built games with Unity and C# since 2023, and I also build tools and interactive software. Looking for my next role in Haifa, Tel Aviv, or remote.">
 <meta property="og:title" content="Razan — Software Engineer">
-<meta property="og:description" content="Games, tools, and interactive software. Unity &amp; C# since 2023. Haifa / Tel Aviv / remote.">
+<meta property="og:description" content="Unity &amp; C# since 2023. Games, developer tools, realtime and data software. Haifa / Tel Aviv / remote.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f1a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23e8c07a' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 <style>
   :root{
-    --bg:#0b0f1a; --bg-2:#0f1524; --surface:#131b2e; --surface-2:#182238;
+    --bg:#0b0f1a; --bg-2:#0f1524; --surface:#131b2e;
     --line:rgba(148,170,214,.16); --line-strong:rgba(148,170,214,.32);
     --text:#eef2fa; --muted:#a7b4cc; --faint:#7c8dab;
-    --gold:#e8c07a; --gold-2:#f2d49b; --teal:#5fd4c4; --violet:#a78bfa;
-    --radius:18px; --max:1120px;
+    --gold:#e8c07a; --gold-2:#f2d49b; --teal:#5fd4c4;
+    --radius:18px; --max:1080px;
     --shadow:0 24px 60px rgba(0,0,0,.45);
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{
-    background:var(--bg); color:var(--text);
+  body{background:var(--bg);color:var(--text);
     font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
-    line-height:1.65; -webkit-font-smoothing:antialiased; overflow-x:hidden;
-  }
+    line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   ::selection{background:rgba(232,192,122,.35)}
   a{color:inherit}
   img{display:block;max-width:100%}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-
-  /* ---------- background ---------- */
   .aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;background:
-    radial-gradient(1100px 600px at 85% -10%,rgba(167,139,250,.16),transparent 60%),
-    radial-gradient(900px 560px at -10% 22%,rgba(95,212,196,.12),transparent 60%),
-    radial-gradient(800px 500px at 55% 110%,rgba(232,192,122,.10),transparent 60%),
-    var(--bg)}
-  .aurora::after{content:"";position:absolute;inset:0;
-    background-image:linear-gradient(rgba(148,170,214,.05) 1px,transparent 1px),
-                     linear-gradient(90deg,rgba(148,170,214,.05) 1px,transparent 1px);
-    background-size:56px 56px;
-    -webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%);
-            mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
+    radial-gradient(1100px 600px at 85% -10%,rgba(167,139,250,.14),transparent 60%),
+    radial-gradient(900px 560px at -10% 22%,rgba(95,212,196,.10),transparent 60%),
+    radial-gradient(800px 500px at 55% 110%,rgba(232,192,122,.08),transparent 60%),var(--bg)}
 
-  /* ---------- nav ---------- */
   header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
     background:rgba(11,15,26,.72);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:.02em}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700}
   .brand .mark{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
     background:linear-gradient(145deg,#1b2742,#0f1524);border:1px solid var(--line-strong);
-    font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--gold)}
-  .brand small{display:block;font-weight:500;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint)}
-  .nav-links{display:flex;align-items:center;gap:28px}
-  .nav-links a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:500;transition:color .2s}
+    font-family:Georgia,serif;font-size:20px;color:var(--gold)}
+  .brand small{display:block;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+  .nav-links{display:flex;align-items:center;gap:26px}
+  .nav-links a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:500}
   .nav-links a:hover{color:var(--text)}
-  .nav-cta{border:1px solid var(--line-strong);border-radius:999px;padding:8px 18px;color:var(--text)!important;
-    background:rgba(232,192,122,.08);transition:background .2s,border-color .2s}
+  .nav-cta{border:1px solid var(--line-strong);border-radius:999px;padding:8px 18px;color:var(--text)!important;background:rgba(232,192,122,.08)}
   .nav-cta:hover{background:rgba(232,192,122,.16);border-color:var(--gold)}
 
-  /* ---------- hero ---------- */
-  .hero{padding:96px 0 72px;text-align:left}
-  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;
-    letter-spacing:.16em;text-transform:uppercase;color:var(--gold);
+  .hero{padding:84px 0 64px}
+  .status{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;font-weight:600;color:var(--gold-2);
     border:1px solid rgba(232,192,122,.35);border-radius:999px;padding:7px 16px;background:rgba(232,192,122,.06)}
-  .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 0 rgba(95,212,196,.6);animation:pulse 2.4s infinite}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(95,212,196,.55)}70%{box-shadow:0 0 0 9px rgba(95,212,196,0)}100%{box-shadow:0 0 0 0 rgba(95,212,196,0)}}
-  h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.01em;
-    font-size:clamp(44px,7.5vw,84px);line-height:1.05;margin:28px 0 8px}
-  h1 .accent{background:linear-gradient(92deg,var(--gold) 10%,var(--gold-2) 45%,var(--teal) 100%);
+  .status .dot{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(40px,6.5vw,72px);line-height:1.08;margin:26px 0 10px}
+  h1 .accent{background:linear-gradient(92deg,var(--gold),var(--gold-2) 50%,var(--teal));
     -webkit-background-clip:text;background-clip:text;color:transparent}
-  .role{font-size:clamp(20px,3vw,28px);color:var(--muted);font-weight:500;margin-bottom:22px}
-  .lede{max-width:680px;font-size:18px;color:var(--muted)}
-  .lede strong{color:var(--text);font-weight:600}
-  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+  .role{font-size:clamp(19px,2.8vw,25px);color:var(--text);font-weight:600;margin-bottom:18px}
+  .lede{max-width:700px;font-size:17.5px;color:var(--muted)}
+  .lede strong{color:var(--text)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
   .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:16px;
-    border-radius:999px;padding:14px 28px;transition:transform .15s,box-shadow .2s,background .2s,border-color .2s}
-  .btn:active{transform:translateY(1px)}
-  .btn-primary{background:linear-gradient(135deg,var(--gold),#d9a94f);color:#1a1405;box-shadow:0 12px 32px rgba(232,192,122,.25)}
-  .btn-primary:hover{box-shadow:0 16px 40px rgba(232,192,122,.38)}
+    border-radius:999px;padding:14px 28px;transition:box-shadow .2s,background .2s,border-color .2s}
+  .btn-primary{background:linear-gradient(135deg,var(--gold),#d9a94f);color:#1a1405;box-shadow:0 12px 32px rgba(232,192,122,.22)}
+  .btn-primary:hover{box-shadow:0 16px 40px rgba(232,192,122,.35)}
   .btn-ghost{border:1px solid var(--line-strong);color:var(--text);background:rgba(19,27,46,.55)}
-  .btn-ghost:hover{border-color:var(--muted);background:rgba(24,34,56,.8)}
-  .hero-meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:44px;color:var(--faint);font-size:15px}
-  .hero-meta span{display:inline-flex;align-items:center;gap:8px}
-  .hero-meta svg{flex:none}
+  .btn-ghost:hover{border-color:var(--muted)}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:38px;color:var(--faint);font-size:15px}
 
-  /* ---------- sections ---------- */
-  section{padding:72px 0}
-  .section-head{max-width:720px;margin-bottom:44px}
-  .kicker{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
-  h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(30px,4.5vw,44px);line-height:1.15;margin-bottom:14px}
-  .section-head p{color:var(--muted);font-size:17px}
+  section{padding:64px 0}
+  .section-head{max-width:720px;margin-bottom:40px}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+  h2{font-family:Georgia,serif;font-weight:600;font-size:clamp(28px,4.2vw,40px);line-height:1.15;margin-bottom:12px}
+  .section-head p{color:var(--muted);font-size:16.5px}
 
-  /* ---------- about / skills ---------- */
-  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
-  .panel{background:linear-gradient(160deg,var(--surface),var(--bg-2));border:1px solid var(--line);
-    border-radius:var(--radius);padding:32px}
-  .panel p{color:var(--muted);margin-bottom:16px;font-size:16.5px}
+  /* featured case studies */
+  .case{display:grid;grid-template-columns:.92fr 1.08fr;gap:0;background:linear-gradient(165deg,var(--surface),var(--bg-2));
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:28px;
+    transition:border-color .25s,box-shadow .25s}
+  .case:hover{border-color:var(--line-strong);box-shadow:var(--shadow)}
+  .case .thumb{position:relative;background:#0a0e18;min-height:260px}
+  .case .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .badge{position:absolute;top:14px;left:14px;font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+    padding:5px 12px;border-radius:999px;background:rgba(11,15,26,.78);border:1px solid var(--line-strong);color:var(--gold-2)}
+  .badge.game{color:var(--teal)}
+  .case-body{padding:30px 32px}
+  .case-body h3{font-size:24px;font-weight:700;margin-bottom:2px}
+  .case-body .sub{color:var(--gold);font-size:14.5px;font-weight:600;margin-bottom:14px}
+  .case-body p{color:var(--muted);font-size:15.5px;margin-bottom:12px}
+  .case-body p strong{color:var(--text);font-weight:600}
+  .proof{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0 20px}
+  .proof li{font-size:13px;font-weight:600;color:var(--teal);border:1px solid rgba(95,212,196,.35);
+    background:rgba(95,212,196,.07);border-radius:999px;padding:4px 12px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+  .tags li{font-size:13px;font-weight:500;color:var(--muted);border:1px solid var(--line);
+    background:rgba(11,15,26,.45);border-radius:999px;padding:4px 12px}
+  .case-links{display:flex;flex-wrap:wrap;gap:22px;margin-top:4px}
+  .card-link{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15.5px;color:var(--text)}
+  .card-link .arrow{color:var(--gold);transition:transform .2s}
+  .card-link:hover{color:var(--gold-2)}
+  .card-link:hover .arrow{transform:translateX(4px)}
+
+  /* compact grid */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .card{display:flex;flex-direction:column;background:linear-gradient(165deg,var(--surface),var(--bg-2));
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-4px);border-color:var(--line-strong);box-shadow:var(--shadow)}
+  .card .thumb{position:relative;aspect-ratio:16/8;background:#0a0e18;border-bottom:1px solid var(--line)}
+  .card .thumb img{width:100%;height:100%;object-fit:cover}
+  .card-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+  .card-body h3{font-size:19px;font-weight:700;margin-bottom:2px}
+  .card-body .sub{color:var(--gold);font-size:13.5px;font-weight:600;margin-bottom:10px}
+  .card-body p{color:var(--muted);font-size:15px;margin-bottom:16px}
+  .card-body .tags{margin-bottom:18px}
+  .card-body .card-link{margin-top:auto}
+  .preview-note{color:var(--faint);font-size:14px;margin-top:24px}
+
+  /* skills + about */
+  .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .skill-card{background:linear-gradient(160deg,var(--surface),var(--bg-2));border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .skill-card h3{font-size:16.5px;margin-bottom:14px}
+  .skill-card ul{list-style:none;color:var(--muted);font-size:15px;display:grid;gap:8px}
+  .skill-card li::before{content:"— ";color:var(--gold)}
+  .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:start}
+  .panel{background:linear-gradient(160deg,var(--surface),var(--bg-2));border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+  .panel p{color:var(--muted);margin-bottom:14px;font-size:16px}
   .panel p:last-child{margin-bottom:0}
   .panel strong{color:var(--text)}
-  .facts{list-style:none;display:grid;gap:0}
-  .facts li{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15.5px}
-  .facts li:last-child{border-bottom:none;padding-bottom:0}
+  .facts{list-style:none}
+  .facts li{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
   .facts li:first-child{padding-top:0}
-  .facts .k{color:var(--faint);font-weight:600;letter-spacing:.04em;white-space:nowrap}
-  .facts .v{text-align:right;color:var(--text);font-weight:500}
-  .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-  .skill-card{background:linear-gradient(160deg,var(--surface),var(--bg-2));border:1px solid var(--line);
-    border-radius:var(--radius);padding:28px;transition:border-color .2s,transform .2s}
-  .skill-card:hover{border-color:var(--line-strong);transform:translateY(-3px)}
-  .skill-card h3{font-size:17px;margin-bottom:6px;display:flex;align-items:center;gap:10px}
-  .skill-card h3 .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;flex:none;
-    background:rgba(95,212,196,.1);border:1px solid rgba(95,212,196,.3);color:var(--teal)}
-  .skill-card:nth-child(2) h3 .ic{background:rgba(167,139,250,.1);border-color:rgba(167,139,250,.35);color:var(--violet)}
-  .skill-card:nth-child(3) h3 .ic{background:rgba(232,192,122,.1);border-color:rgba(232,192,122,.35);color:var(--gold)}
-  .skill-card>p{color:var(--faint);font-size:14.5px;margin-bottom:18px}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
-  .tags li{font-size:13.5px;font-weight:500;color:var(--muted);border:1px solid var(--line);
-    background:rgba(11,15,26,.45);border-radius:999px;padding:5px 13px}
+  .facts li:last-child{border-bottom:none;padding-bottom:0}
+  .facts .k{color:var(--faint);font-weight:600;white-space:nowrap}
+  .facts .v{text-align:right;font-weight:500}
+  .facts a{color:var(--gold-2);text-decoration:none}
 
-  /* ---------- projects ---------- */
-  .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
-  .filter-btn{font:inherit;font-size:15px;font-weight:600;cursor:pointer;color:var(--muted);
-    background:rgba(19,27,46,.6);border:1px solid var(--line);border-radius:999px;padding:10px 22px;
-    transition:all .2s}
-  .filter-btn:hover{color:var(--text);border-color:var(--line-strong)}
-  .filter-btn[aria-pressed="true"]{background:linear-gradient(135deg,var(--gold),#d9a94f);color:#1a1405;border-color:transparent}
-  .group-title{display:flex;align-items:baseline;gap:16px;margin:8px 0 26px}
-  .group-title h3{font-family:Georgia,"Times New Roman",serif;font-size:28px;font-weight:600}
-  .group-title span{color:var(--faint);font-size:15px}
-  .group-title::after{content:"";flex:1;height:1px;background:var(--line)}
-  .group{margin-bottom:64px}
-  .group:last-child{margin-bottom:0}
-  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
-  .cards.three{grid-template-columns:repeat(3,1fr)}
-  .card{display:flex;flex-direction:column;background:linear-gradient(165deg,var(--surface),var(--bg-2));
-    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
-    transition:transform .25s,border-color .25s,box-shadow .25s}
-  .card:hover{transform:translateY(-5px);border-color:var(--line-strong);box-shadow:var(--shadow)}
-  .thumb{position:relative;aspect-ratio:16/9;background:#0a0e18;overflow:hidden;border-bottom:1px solid var(--line)}
-  .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-  .card:hover .thumb img{transform:scale(1.04)}
-  .thumb .badge{position:absolute;top:14px;left:14px;font-size:11.5px;font-weight:700;letter-spacing:.1em;
-    text-transform:uppercase;padding:5px 12px;border-radius:999px;backdrop-filter:blur(8px);
-    background:rgba(11,15,26,.72);border:1px solid var(--line-strong);color:var(--gold-2)}
-  .badge.game{color:var(--teal)}
-  .card-body{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
-  .card-body h4{font-size:21px;font-weight:700;letter-spacing:-.01em;margin-bottom:4px}
-  .card-body .sub{color:var(--gold);font-size:14px;font-weight:600;letter-spacing:.03em;margin-bottom:12px}
-  .card-body p{color:var(--muted);font-size:15.5px;margin-bottom:18px}
-  .card-body .tags{margin-bottom:24px}
-  .card-link{margin-top:auto;display:inline-flex;align-items:center;gap:9px;text-decoration:none;
-    font-weight:600;font-size:15.5px;color:var(--text)}
-  .card-link .arrow{transition:transform .2s;color:var(--gold)}
-  .card-link:hover .arrow{transform:translateX(4px)}
-  .card-link:hover{color:var(--gold-2)}
-  .preview-note{color:var(--faint);font-size:14px;margin-top:28px}
-
-  /* ---------- contact / footer ---------- */
-  .contact-panel{text-align:center;padding:64px 32px;border-radius:24px;position:relative;overflow:hidden;
+  .contact-panel{text-align:center;padding:56px 32px;border-radius:24px;position:relative;overflow:hidden;
     background:linear-gradient(160deg,#1a2440,var(--bg-2));border:1px solid var(--line-strong)}
-  .contact-panel::before{content:"";position:absolute;inset:0;
-    background:radial-gradient(560px 260px at 50% -40px,rgba(232,192,122,.18),transparent 70%)}
-  .contact-panel>*{position:relative}
-  .contact-panel h2{margin-bottom:14px}
-  .contact-panel p{color:var(--muted);max-width:560px;margin:0 auto 32px;font-size:17px}
-  footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--faint);font-size:14.5px}
-  .foot{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between}
+  .contact-panel p{color:var(--muted);max-width:560px;margin:0 auto 28px;font-size:16.5px}
+  footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--faint);font-size:14.5px}
+  .foot{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center;justify-content:space-between}
   .foot a{color:var(--muted);text-decoration:none}
   .foot a:hover{color:var(--text)}
 
-  /* ---------- reveal ---------- */
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease}
   .reveal.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    .reveal{opacity:1;transform:none;transition:none}
-    .eyebrow .dot{animation:none}
-    .card,.thumb img{transition:none}
-  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
 
-  /* ---------- responsive ---------- */
-  @media (max-width:960px){
-    .cards.three{grid-template-columns:repeat(2,1fr)}
-    .skills-grid{grid-template-columns:1fr 1fr}
+  @media (max-width:900px){
+    .case{grid-template-columns:1fr}
+    .case .thumb{min-height:0;aspect-ratio:16/9}
+    .skills-grid{grid-template-columns:1fr}
     .about-grid{grid-template-columns:1fr}
   }
   @media (max-width:680px){
     .nav-links a:not(.nav-cta){display:none}
-    .hero{padding:64px 0 52px}
-    section{padding:52px 0}
-    .cards,.cards.three,.skills-grid{grid-template-columns:1fr}
-    .panel{padding:26px}
+    .hero{padding:56px 0 44px}
+    section{padding:48px 0}
+    .cards{grid-template-columns:1fr}
+    .case-body,.panel{padding:24px}
     .facts li{flex-direction:column;gap:2px}
     .facts .v{text-align:left}
     .btn{width:100%;justify-content:center}
-    .contact-panel{padding:48px 24px}
+    .contact-panel{padding:44px 22px}
   }
 </style>
 </head>
@@ -209,9 +173,9 @@
       <span>Razan<small>Software Engineer</small></span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#about">About</a>
+      <a href="#work">Work</a>
       <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
       <a class="nav-cta" href="https://github.com/razan8-9" target="_blank" rel="noopener">GitHub ↗</a>
     </nav>
   </div>
@@ -220,68 +184,178 @@
 <main id="top">
   <!-- ================= HERO ================= -->
   <div class="wrap hero">
-    <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to new opportunities</span>
+    <span class="status"><span class="dot" aria-hidden="true"></span>Looking for my next role — Haifa, Tel Aviv, or remote</span>
     <h1>Hi, I'm <span class="accent">Razan</span>.</h1>
-    <p class="role">Software Engineer — games, tools &amp; interactive products</p>
+    <p class="role">Software engineer — Unity &amp; C# since 2023, plus JavaScript and Node.</p>
     <p class="lede">
-      I've been building games with <strong>Unity and C# since 2023</strong>, and I bring the same
-      systems thinking to software beyond games: developer tools, realtime collaboration, and
-      data products. I love turning complex systems into experiences that feel simple —
-      and I'm a <strong>quick learner</strong> who picks up new stacks fast.
+      I started in game development, and games are still where a lot of my work lives.
+      But the problems I like — state that has to stay consistent, systems that have to
+      stay fast, tools people actually understand — show up everywhere. So alongside five
+      Unity games, I've built a <strong>realtime whiteboard</strong>, a
+      <strong>codebase visualizer</strong>, and a <strong>CSV explorer</strong>.
+      Everything below is on GitHub, with the code and the tests.
     </p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="#projects">Explore my projects</a>
-      <a class="btn btn-ghost" href="https://github.com/razan8-9" target="_blank" rel="noopener">
-        <svg width="19" height="19" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-        github.com/razan8-9
-      </a>
+      <a class="btn btn-primary" href="#work">See the work</a>
+      <a class="btn btn-ghost" href="https://github.com/razan8-9" target="_blank" rel="noopener">github.com/razan8-9</a>
     </div>
     <div class="hero-meta">
-      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>Haifa · Tel Aviv · Remote</span>
-      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>Unity &amp; C# since 2023</span>
-      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Games · Tools · Interactive software</span>
+      <span>📍 Haifa · Tel Aviv · Remote</span>
+      <span>Open to games, tools, interactive products, and systems-heavy software</span>
     </div>
   </div>
 
-  <!-- ================= ABOUT ================= -->
-  <section id="about">
+  <!-- ================= FEATURED ================= -->
+  <section id="work">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="kicker">About</p>
-        <h2>Systems thinker, builder at heart</h2>
+        <p class="kicker">Featured work</p>
+        <h2>Four projects, and the decisions behind them</h2>
+        <p>Short version of each: what I was trying to solve, the call I made, and how I checked it worked. The READMEs go deeper.</p>
       </div>
-      <div class="about-grid">
-        <div class="panel reveal">
-          <p>
-            I'm a software engineer specializing in game development with <strong>Unity and C#</strong>,
-            which I've been doing since <strong>2023</strong>. Game development taught me to think in
-            systems — how entities, state, and feedback loops interact — and to care deeply about
-            performance, responsiveness, and how software <em>feels</em> to use.
-          </p>
-          <p>
-            That mindset travels well. Alongside my games, I build <strong>software tools and
-            interactive products</strong>: a codebase visualizer that maps dependency graphs, a
-            realtime collaborative whiteboard, and a data explorer with anomaly detection and
-            forecasting. Different domains, same craft — clean architecture, thoughtful UX, and
-            code that's easy to extend.
-          </p>
-          <p>
-            I'm open to software roles across <strong>games, tools, interactive products, and
-            systems-heavy software</strong>. I'm a quick learner, comfortable ramping up on new
-            technologies, and I do my best work on teams that value curiosity and craft.
-          </p>
+
+      <article class="case reveal">
+        <div class="thumb">
+          <img src="https://raw.githubusercontent.com/razan8-9/CollabCanvas/main/preview/app-preview.svg" alt="CollabCanvas preview: a shared whiteboard with two collaborators' cursors" loading="lazy">
+          <span class="badge">Software</span>
         </div>
-        <div class="panel reveal">
-          <ul class="facts">
-            <li><span class="k">Role</span><span class="v">Software Engineer</span></li>
-            <li><span class="k">Focus</span><span class="v">Games, tools &amp; interactive products</span></li>
-            <li><span class="k">Core stack</span><span class="v">Unity · C#</span></li>
-            <li><span class="k">Building since</span><span class="v">2023</span></li>
-            <li><span class="k">Location</span><span class="v">Haifa / Tel Aviv / Remote</span></li>
-            <li><span class="k">GitHub</span><span class="v"><a href="https://github.com/razan8-9" target="_blank" rel="noopener" style="color:var(--gold-2);text-decoration:none">github.com/razan8-9 ↗</a></span></li>
-          </ul>
+        <div class="case-body">
+          <h3>CollabCanvas</h3>
+          <p class="sub">Realtime collaborative whiteboard · Node, WebSockets</p>
+          <p><strong>The problem.</strong> A shared whiteboard looks easy until two people draw at once, someone's connection drops, and a late joiner needs to see exactly the same board as everyone else.</p>
+          <p><strong>The call I made.</strong> The server owns the truth. Each room keeps an append-only log of strokes, and clients just render that log in order. That one decision made undo, clear, and the eraser simple — they're operations on the log, not on pixels. Cursors are the opposite: relayed live, never stored. I also validate every message on both sides of the wire with one shared module, so a malformed frame gets an error reply instead of corrupting the board.</p>
+          <p><strong>Where it stands.</strong> Rooms by link, live presence, reconnect with snapshot resync. Rooms live in memory for now — a restart clears boards, and the README explains how the log would map onto a database table.</p>
+          <ul class="proof"><li>15 unit tests</li><li>Live two-client WebSocket checks</li><li>No build step</li></ul>
+          <div class="case-links">
+            <a class="card-link" href="https://github.com/razan8-9/CollabCanvas" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
         </div>
+      </article>
+
+      <article class="case reveal">
+        <div class="thumb">
+          <img src="https://raw.githubusercontent.com/razan8-9/CodeAtlas/main/preview/app-preview.svg" alt="CodeAtlas preview: a dependency graph of a sample codebase" loading="lazy">
+          <span class="badge">Software</span>
+        </div>
+        <div class="case-body">
+          <h3>CodeAtlas</h3>
+          <p class="sub">Codebase visualizer · JavaScript, canvas</p>
+          <p><strong>The problem.</strong> Joining a new codebase, I always ask the same things: what depends on what, which file breaks everything if I touch it, is there a circular dependency hiding somewhere? A file tree doesn't answer any of that.</p>
+          <p><strong>The call I made.</strong> CodeAtlas parses JS, TypeScript, and C# in the browser — nothing gets uploaded — and draws the dependency graph. I wrote a lightweight parser instead of pulling in a full AST library. That's a real tradeoff: it can miss exotic syntax, and the README says so plainly. In return the whole thing is dependency-free, fast, and easy to read. Cycles are found with Tarjan's algorithm and reported as a concrete path, like <code>auth.js → session.js → auth.js</code>, not just a warning count.</p>
+          <p><strong>Where it stands.</strong> Ships with a 12-file sample codebase (with a deliberate cycle in it) so it demos on first load. The layout is O(n²), which is fine for reading-sized graphs and wrong for a monorepo — noted in the README too.</p>
+          <ul class="proof"><li>14 unit tests</li><li>Zero dependencies</li><li>Runs fully in the browser</li></ul>
+          <div class="case-links">
+            <a class="card-link" href="https://github.com/razan8-9/CodeAtlas" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="case reveal">
+        <div class="thumb">
+          <img src="https://raw.githubusercontent.com/razan8-9/DataLens/main/preview/app-preview.svg" alt="DataLens preview: charts and statistics for a sample CSV dataset" loading="lazy">
+          <span class="badge">Software</span>
+        </div>
+        <div class="case-body">
+          <h3>DataLens</h3>
+          <p class="sub">CSV explorer with anomaly detection · JavaScript, canvas</p>
+          <p><strong>The problem.</strong> Most "quick look at this spreadsheet" questions don't need a BI tool. They need column types, distributions, the obvious outliers, and a chart — in under a minute.</p>
+          <p><strong>The call I made.</strong> I wrote the pieces by hand: the CSV parser (quoted fields, embedded newlines, delimiter detection), the statistics, the regression, the canvas charts. Partly to keep it dependency-free, mostly so the fundamentals are visible in the code. The part I care about most is honesty in the output: every flagged outlier comes with a plain-language reason, and when the forecast fits poorly, the app says "weak fit" instead of dressing the number up. On the sample data the R² is 0.337, and it tells you that.</p>
+          <p><strong>Where it stands.</strong> Drag in a CSV or use the built-in 216-row sample. Exports a cleaned CSV and a Markdown report. The forecast is a straight line — no seasonality yet.</p>
+          <ul class="proof"><li>35 unit tests, known-value assertions</li><li>Zero dependencies</li><li>Data never leaves the page</li></ul>
+          <div class="case-links">
+            <a class="card-link" href="https://github.com/razan8-9/DataLens" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="case reveal">
+        <div class="thumb">
+          <img src="https://raw.githubusercontent.com/razan8-9/Dungeon-Delver/main/preview/web-demo-preview.svg" alt="Dungeon Delver web-demo preview: a procedurally generated dungeon floor" loading="lazy">
+          <span class="badge game">Game · Unity</span>
+        </div>
+        <div class="case-body">
+          <h3>Dungeon Delver</h3>
+          <p class="sub">Procedural roguelike · Unity, C#</p>
+          <p><strong>The problem.</strong> Procedural dungeons fail in boring ways: a room you can't reach, stairs behind a wall, an enemy spawning on top of you. I wanted generation that couldn't produce an unfair floor.</p>
+          <p><strong>The call I made.</strong> Connectivity is guaranteed by construction, not checked after the fact — rooms are placed, then chain-connected with corridors, plus a few loops. The stairs go on the tile farthest from the entrance by BFS distance, and enemies spawn at least 8 tiles away. Enemies only chase when you're in range <em>and</em> in line of sight, and they path around walls with BFS. No homing through walls.</p>
+          <p><strong>How it's built.</strong> All the rules live in a pure C# core with no Unity references, so generation and AI are unit-testable without the engine — and the same core is ported to the playable web demo, seed for seed. Same seed, same dungeon, both platforms.</p>
+          <ul class="proof"><li>EditMode tests across hundreds of seeds</li><li>Seeded, fully reproducible runs</li><li>Playable web demo in the repo</li></ul>
+          <div class="case-links">
+            <a class="card-link" href="https://github.com/razan8-9/Dungeon-Delver" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= MORE PROJECTS ================= -->
+  <section id="more">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">More projects</p>
+        <h2>The rest of the shelf</h2>
+        <p>Four more Unity projects, each built around one system I wanted to get right.</p>
       </div>
+      <div class="cards">
+
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://raw.githubusercontent.com/razan8-9/Questbound-RPG-System/main/preview/web-demo-preview.svg" alt="Questbound RPG System web-demo preview" loading="lazy">
+            <span class="badge game">Game · Unity</span>
+          </div>
+          <div class="card-body">
+            <h3>Questbound RPG System</h3>
+            <p class="sub">Quests, inventory, dialogue, save/load</p>
+            <p>The architecture under an RPG, built as data-driven systems: adding a quest means adding data rows, not code paths. Turn-ins are transactional — if the reward doesn't fit in your bag, the quest stays ready instead of eating it. Save/load round-trips byte-for-byte, which makes it testable.</p>
+            <ul class="tags"><li>C#</li><li>State machines</li><li>JSON persistence</li><li>EditMode tests</li></ul>
+            <a class="card-link" href="https://github.com/razan8-9/Questbound-RPG-System" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://raw.githubusercontent.com/razan8-9/Neon-Rush-3D/main/preview/web-demo-preview.svg" alt="Neon Rush 3D web-demo preview" loading="lazy">
+            <span class="badge game">Game · Unity</span>
+          </div>
+          <div class="card-body">
+            <h3>Neon Rush 3D</h3>
+            <p class="sub">3D endless runner, built for performance</p>
+            <p>Obstacles and coins come from a capped, prewarmed object pool, so a long run doesn't keep allocating. The spawn planner is seeded and guarantees at least one free lane in every row — the game can get fast, but it can't get unfair. Keyboard, mouse, and swipe input.</p>
+            <ul class="tags"><li>C#</li><li>Object pooling</li><li>Mobile input</li><li>EditMode tests</li></ul>
+            <a class="card-link" href="https://github.com/razan8-9/Neon-Rush-3D" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://raw.githubusercontent.com/razan8-9/Final-Project/main/preview/web-demo-preview.svg" alt="Starfall Defender web-demo preview" loading="lazy">
+            <span class="badge game">Game · Unity</span>
+          </div>
+          <div class="card-body">
+            <h3>Starfall Defender</h3>
+            <p class="sub">Tower defense</p>
+            <p>Three tower types, grid placement with range preview, upgrades and selling, an economy, and 10 deterministic waves. I tuned it by simulation: a reasonable build wins all 10 waves, building nothing loses by wave 3. That gap is the game.</p>
+            <ul class="tags"><li>C#</li><li>Game systems</li><li>Balance by simulation</li><li>EditMode tests</li></ul>
+            <a class="card-link" href="https://github.com/razan8-9/Final-Project" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://raw.githubusercontent.com/razan8-9/Maze-Game/main/preview/web-demo-preview.svg" alt="Maze-Game web-demo preview" loading="lazy">
+            <span class="badge game">Game · Unity</span>
+          </div>
+          <div class="card-body">
+            <h3>Maze-Game</h3>
+            <p class="sub">Seeded procedural mazes</p>
+            <p>Every maze is generated from a seed, the exit sits at the BFS-farthest point from the start, and the stars hide in dead ends — so exploring is rewarded and the shortest path is never the whole story. Three difficulties, timer, best times, keyboard and touch.</p>
+            <ul class="tags"><li>C#</li><li>Procedural generation</li><li>BFS</li><li>EditMode tests</li></ul>
+            <a class="card-link" href="https://github.com/razan8-9/Maze-Game" target="_blank" rel="noopener">Code on GitHub <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+      </div>
+      <p class="preview-note">Game images are previews rendered from each project's playable web demo, not Unity screenshots. Each repo has the Unity project, the web demo, and its tests.</p>
     </div>
   </section>
 
@@ -290,185 +364,65 @@
     <div class="wrap">
       <div class="section-head reveal">
         <p class="kicker">Skills</p>
-        <h2>What I bring to a team</h2>
-        <p>Deep roots in game systems, with a growing toolkit for general software — every skill below is demonstrated in the projects that follow.</p>
+        <h2>What I work with</h2>
+        <p>Everything here is in the projects above — if it's listed, there's code behind it.</p>
       </div>
       <div class="skills-grid">
         <div class="skill-card reveal">
-          <h3><span class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></span>Core Engineering</h3>
-          <p>Languages and foundations I build on every day.</p>
-          <ul class="tags">
-            <li>C#</li><li>Unity</li><li>Git &amp; GitHub</li>
-            <li>Object-Oriented Design</li><li>Data Structures</li>
-            <li>Algorithms</li><li>Modular Architecture</li>
+          <h3>Languages &amp; tools</h3>
+          <ul>
+            <li>C# and Unity (since 2023)</li>
+            <li>JavaScript, Node.js, HTML/CSS</li>
+            <li>Git and GitHub</li>
+            <li>Unit testing — NUnit EditMode, node:test</li>
           </ul>
         </div>
         <div class="skill-card reveal">
-          <h3><span class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="6"/><path d="M7 10v4M5 12h4"/><circle cx="16" cy="10.5" r=".6" fill="currentColor"/><circle cx="18.5" cy="13.5" r=".6" fill="currentColor"/></svg></span>Game Systems</h3>
-          <p>Gameplay architecture and the systems underneath it.</p>
-          <ul class="tags">
-            <li>Procedural Generation</li><li>Enemy AI &amp; Pathfinding</li>
-            <li>Object Pooling</li><li>Quest &amp; Dialogue Systems</li>
-            <li>Inventory Systems</li><li>Save / Load</li>
-            <li>Mobile Input</li><li>Game UI</li>
+          <h3>Game development</h3>
+          <ul>
+            <li>Procedural generation with seeded RNG</li>
+            <li>Pathfinding and enemy AI (BFS, line of sight)</li>
+            <li>Object pooling and performance work</li>
+            <li>Quest, inventory, dialogue, save/load systems</li>
+            <li>Mobile and touch input, game UI/HUD</li>
           </ul>
         </div>
         <div class="skill-card reveal">
-          <h3><span class="ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span>Software &amp; Tools</h3>
-          <p>Interactive products beyond the game engine.</p>
-          <ul class="tags">
-            <li>Realtime Collaboration</li><li>WebSockets</li>
-            <li>Data Visualization</li><li>Dependency Graphs</li>
-            <li>Anomaly Detection</li><li>Forecasting</li>
-            <li>Developer Tools</li><li>Interactive UX</li>
+          <h3>Software beyond games</h3>
+          <ul>
+            <li>Realtime systems — WebSockets, presence, resync</li>
+            <li>Data work — parsing, statistics, anomaly detection</li>
+            <li>Graph algorithms and canvas visualization</li>
+            <li>Input validation at trust boundaries</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= PROJECTS ================= -->
-  <section id="projects">
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="kicker">Projects</p>
-        <h2>Selected work</h2>
-        <p>Eight projects spanning software tools and games — each one open source on GitHub, with the code ready to explore.</p>
+        <p class="kicker">About</p>
+        <h2>A bit about me</h2>
       </div>
-
-      <div class="filters" role="group" aria-label="Filter projects">
-        <button class="filter-btn" data-filter="all" aria-pressed="true">All projects</button>
-        <button class="filter-btn" data-filter="software" aria-pressed="false">Software</button>
-        <button class="filter-btn" data-filter="games" aria-pressed="false">Games</button>
-      </div>
-
-      <!-- ===== Software ===== -->
-      <div class="group" data-group="software">
-        <div class="group-title"><h3>Software</h3><span>Tools &amp; interactive products</span></div>
-        <div class="cards three">
-
-          <article class="card reveal">
-            <div class="thumb">
-              <img src="https://raw.githubusercontent.com/razan8-9/CodeAtlas/main/preview/app-preview.svg" alt="CodeAtlas app preview showing a codebase dependency graph" loading="lazy">
-              <span class="badge">Software</span>
-            </div>
-            <div class="card-body">
-              <h4>CodeAtlas</h4>
-              <p class="sub">Codebase visualizer</p>
-              <p>Turns a codebase into a map you can actually read: an interactive dependency graph, complexity hotspots that surface risky files, and cycle detection that flags tangled architecture before it bites.</p>
-              <ul class="tags"><li>Dependency Graphs</li><li>Static Analysis</li><li>Cycle Detection</li></ul>
-              <a class="card-link" href="https://github.com/razan8-9/CodeAtlas" target="_blank" rel="noopener">View on GitHub <span class="arrow" aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="thumb">
-              <img src="https://raw.githubusercontent.com/razan8-9/CollabCanvas/main/preview/app-preview.svg" alt="CollabCanvas app preview showing a shared whiteboard with collaborators" loading="lazy">
-              <span class="badge">Software</span>
-            </div>
-            <div class="card-body">
-              <h4>CollabCanvas</h4>
-              <p class="sub">Realtime collaborative whiteboard</p>
-              <p>A shared whiteboard where multiple people draw together in realtime — rooms to organize sessions, live presence so you can see who's where, and a WebSocket server keeping everyone in sync.</p>
-              <ul class="tags"><li>WebSockets</li><li>Realtime Sync</li><li>Presence</li></ul>
-              <a class="card-link" href="https://github.com/razan8-9/CollabCanvas" target="_blank" rel="noopener">View on GitHub <span class="arrow" aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="thumb">
-              <img src="https://raw.githubusercontent.com/razan8-9/DataLens/main/preview/app-preview.svg" alt="DataLens app preview showing charts and statistics for a CSV dataset" loading="lazy">
-              <span class="badge">Software</span>
-            </div>
-            <div class="card-body">
-              <h4>DataLens</h4>
-              <p class="sub">CSV data explorer</p>
-              <p>Drop in a CSV and start asking questions: instant statistics, interactive charts, anomaly detection that highlights outliers, and forecasting that projects trends forward.</p>
-              <ul class="tags"><li>Data Visualization</li><li>Statistics</li><li>Forecasting</li></ul>
-              <a class="card-link" href="https://github.com/razan8-9/DataLens" target="_blank" rel="noopener">View on GitHub <span class="arrow" aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
+      <div class="about-grid">
+        <div class="panel reveal">
+          <p>I started learning game development in <strong>2023</strong> and have been building with Unity and C# since. Games taught me to think in systems: how state changes, what breaks at the edges, and whether the thing still feels good when it's running fast.</p>
+          <p>That way of thinking turned out to travel. The whiteboard's stroke log, the dungeon's seeded generation, the CSV parser's state machine — different domains, same habits: keep the core logic separate from the presentation, make it testable, and write down the tradeoffs instead of hiding them.</p>
+          <p>I'm a <strong>quick learner</strong> and I'm not limiting myself to one corner of the industry. Games, developer tools, interactive products, systems-heavy software — if the problems are interesting, I want to hear about them.</p>
         </div>
-      </div>
-
-      <!-- ===== Games ===== -->
-      <div class="group" data-group="games">
-        <div class="group-title"><h3>Games</h3><span>Built with Unity &amp; C#</span></div>
-        <div class="cards">
-
-          <article class="card reveal">
-            <div class="thumb">
-              <img src="https://raw.githubusercontent.com/razan8-9/Maze-Game/main/preview/web-demo-preview.svg" alt="Maze-Game web-demo preview" loading="lazy">
-              <span class="badge game">Game</span>
-            </div>
-            <div class="card-body">
-              <h4>Maze-Game</h4>
-              <p class="sub">Procedural maze generation</p>
-              <p>A maze game built around procedural generation — every run carves a fresh layout, so no two escapes are ever the same. A study in generation algorithms and clean game structure.</p>
-              <ul class="tags"><li>Unity</li><li>C#</li><li>Procedural Generation</li></ul>
-              <a class="card-link" href="https://github.com/razan8-9/Maze-Game" target="_blank" rel="noopener">View on GitHub <span class="arrow" aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="thumb">
-              <img src="https://raw.githubusercontent.com/razan8-9/Final-Project/main/preview/web-demo-preview.svg" alt="Starfall Defender web-demo preview" loading="lazy">
-              <span class="badge game">Game</span>
-            </div>
-            <div class="card-body">
-              <h4>Starfall Defender</h4>
-              <p class="sub">Tower defense systems</p>
-              <p>A tower defense game with the full systems stack: waves of enemies, tower placement and targeting, economy, and escalating difficulty — architecture designed so new towers and enemies slot in easily.</p>
-              <ul class="tags"><li>Unity</li><li>C#</li><li>Game Systems</li><li>Wave Design</li></ul>
-              <a class="card-link" href="https://github.com/razan8-9/Final-Project" target="_blank" rel="noopener">View on GitHub <span class="arrow" aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="thumb">
-              <img src="https://raw.githubusercontent.com/razan8-9/Neon-Rush-3D/main/preview/web-demo-preview.svg" alt="Neon Rush 3D web-demo preview" loading="lazy">
-              <span class="badge game">Game</span>
-            </div>
-            <div class="card-body">
-              <h4>Neon Rush 3D</h4>
-              <p class="sub">3D endless runner</p>
-              <p>A fast, neon-soaked 3D endless runner built for smooth performance: object pooling keeps allocations near zero during play, and mobile input makes it feel at home on touch devices.</p>
-              <ul class="tags"><li>Unity</li><li>C#</li><li>Object Pooling</li><li>Mobile Input</li></ul>
-              <a class="card-link" href="https://github.com/razan8-9/Neon-Rush-3D" target="_blank" rel="noopener">View on GitHub <span class="arrow" aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="thumb">
-              <img src="https://raw.githubusercontent.com/razan8-9/Dungeon-Delver/main/preview/web-demo-preview.svg" alt="Dungeon Delver web-demo preview" loading="lazy">
-              <span class="badge game">Game</span>
-            </div>
-            <div class="card-body">
-              <h4>Dungeon Delver</h4>
-              <p class="sub">Procedural roguelike</p>
-              <p>A roguelike with procedurally generated dungeons and enemies that hunt you down using BFS pathfinding — every descent is a new layout, and the dungeon's inhabitants always know the way to you.</p>
-              <ul class="tags"><li>Unity</li><li>C#</li><li>BFS Enemy AI</li><li>Procedural Generation</li></ul>
-              <a class="card-link" href="https://github.com/razan8-9/Dungeon-Delver" target="_blank" rel="noopener">View on GitHub <span class="arrow" aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="thumb">
-              <img src="https://raw.githubusercontent.com/razan8-9/Questbound-RPG-System/main/preview/web-demo-preview.svg" alt="Questbound RPG System web-demo preview" loading="lazy">
-              <span class="badge game">Game</span>
-            </div>
-            <div class="card-body">
-              <h4>Questbound RPG System</h4>
-              <p class="sub">RPG systems framework</p>
-              <p>The backbone of an RPG, built as reusable systems: quests, inventory, branching dialogue, and save/load — the kind of modular architecture that lets content grow without rewriting the core.</p>
-              <ul class="tags"><li>Unity</li><li>C#</li><li>Quest System</li><li>Save / Load</li></ul>
-              <a class="card-link" href="https://github.com/razan8-9/Questbound-RPG-System" target="_blank" rel="noopener">View on GitHub <span class="arrow" aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
+        <div class="panel reveal">
+          <ul class="facts">
+            <li><span class="k">Looking for</span><span class="v">Software engineering role</span></li>
+            <li><span class="k">Areas</span><span class="v">Games · tools · interactive · systems</span></li>
+            <li><span class="k">Core stack</span><span class="v">Unity · C# · JavaScript · Node</span></li>
+            <li><span class="k">Building since</span><span class="v">2023</span></li>
+            <li><span class="k">Location</span><span class="v">Haifa / Tel Aviv / Remote</span></li>
+            <li><span class="k">GitHub</span><span class="v"><a href="https://github.com/razan8-9" target="_blank" rel="noopener">github.com/razan8-9 ↗</a></span></li>
+          </ul>
         </div>
-        <p class="preview-note">Game images are web-demo previews illustrating each project, not Unity screenshots.</p>
       </div>
     </div>
   </section>
@@ -477,17 +431,10 @@
   <section id="contact">
     <div class="wrap">
       <div class="contact-panel reveal">
-        <p class="kicker">Get in touch</p>
-        <h2>Let's build something great</h2>
-        <p>
-          I'm looking for my next software engineering role — in games, tools, interactive
-          products, or systems-heavy software — in Haifa, Tel Aviv, or remote.
-          The best way to reach me and see my work is on GitHub.
-        </p>
-        <a class="btn btn-primary" href="https://github.com/razan8-9" target="_blank" rel="noopener">
-          <svg width="19" height="19" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-          Visit my GitHub
-        </a>
+        <p class="kicker">Contact</p>
+        <h2>Want to talk?</h2>
+        <p>I'm looking for my next role in Haifa, Tel Aviv, or remote. The fastest way to reach me — and to see everything above in full — is GitHub.</p>
+        <a class="btn btn-primary" href="https://github.com/razan8-9" target="_blank" rel="noopener">Find me on GitHub</a>
       </div>
     </div>
   </section>
@@ -495,37 +442,20 @@
 
 <footer>
   <div class="wrap foot">
-    <span>© <span id="year">2026</span> Razan — Software Engineer</span>
+    <span>© <span id="year">2026</span> Razan</span>
     <span>Haifa · Tel Aviv · Remote</span>
-    <a href="https://github.com/razan8-9" target="_blank" rel="noopener">github.com/razan8-9 ↗</a>
+    <a href="https://github.com/razan8-9/razan-portfolio" target="_blank" rel="noopener">This site's source ↗</a>
   </div>
 </footer>
 
 <script>
-  // Current year
   document.getElementById('year').textContent = new Date().getFullYear();
-
-  // Project filter
-  var buttons = document.querySelectorAll('.filter-btn');
-  var groups = document.querySelectorAll('[data-group]');
-  buttons.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      buttons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
-      btn.setAttribute('aria-pressed', 'true');
-      var f = btn.getAttribute('data-filter');
-      groups.forEach(function (g) {
-        g.style.display = (f === 'all' || g.getAttribute('data-group') === f) ? '' : 'none';
-      });
-    });
-  });
-
-  // Scroll reveal
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
     document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
   } else {
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
