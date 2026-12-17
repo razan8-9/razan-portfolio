@@ -10,6 +10,8 @@ I'm looking for my next role — games, developer tools, health and education
 software, or systems-heavy work — in Haifa, Tel Aviv, or remote.
 
 - GitHub: https://github.com/razan8-9
+- LinkedIn: https://www.linkedin.com/in/razan-jaber-aa38b9177
+- Email: razanjb1999@gmail.com
 
 ## What's on the site
 
