@@ -25,7 +25,7 @@ decision I made, how I checked it worked), then the rest in a compact grid:
 | CodeAtlas | Codebase visualizer — dependency graph, complexity hotspots, cycle detection | https://github.com/razan8-9/CodeAtlas |
 | DataLens | CSV explorer — statistics, charts, anomaly detection, forecast | https://github.com/razan8-9/DataLens |
 | Dungeon Delver | Procedural roguelike — seeded generation, BFS enemy AI | https://github.com/razan8-9/Dungeon-Delver |
-| SafePlate | HACCP + allergen kit for small food sellers — temp logs, checklists, allergen matrix, QR menu, AR/HE/EN | https://github.com/razan8-9/SafePlate |
+| SafePlate | Wolt-style HACCP + allergen kit — Saffy mascot, Ask Saffy, games/badges, QR fridge stickers, WhatsApp handover, allergen change guard, emergency card, Rescue Bag, live routine tracker, Repeat Yesterday, accessibility toolbar, AR/HE/EN RTL | https://github.com/razan8-9/SafePlate |
 | FocusFlow | ADHD-friendly planner — brain dump, tiny-step splitter, energy check-in, gentle timer | https://github.com/razan8-9/FocusFlow |
 | RoutineBoard | Visual routines and social stories for autistic kids, families, teachers | https://github.com/razan8-9/RoutineBoard |
 | CalmCommute | Accessible, sensory-friendly trip planner in Python — Dijkstra routing profiles, plain-language directions, sample network | https://github.com/razan8-9/CalmCommute |
